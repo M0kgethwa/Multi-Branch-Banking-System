@@ -1,0 +1,6 @@
+bank_name=Standard Bank
+max_customers=100
+max_tellers=10
+max_branches=10
+system_version=1.0
+created=2026/04/30 09:32:58
